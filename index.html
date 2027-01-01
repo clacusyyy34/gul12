@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Challenge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glow"></div>
+    <main class="container">
+        <header>
+            <div class="logo">RANDOM<span>CHALLENGE</span></div>
+            <div class="status">● SYSTEM ONLINE</div>
+        </header>
+
+        <section class="hero">
+            <p class="subtitle">YOUR NEXT MISSION</p>
+            <h1>ГОТОВ К <span>ВЫЗОВУ?</span></h1>
+            <p class="description">Получи случайное испытание и проверь свои возможности.</p>
+        </section>
+
+        <section class="generator">
+            <label for="category">ВЫБЕРИ КАТЕГОРИЮ</label>
+            <select id="category">
+                <option value="all">Все категории</option>
+                <option value="Minecraft">Minecraft</option>
+                <option value="Dota 2">Dota 2</option>
+                <option value="Программирование">Программирование</option>
+                <option value="Творчество">Творчество</option>
+            </select>
+
+            <div class="challenge-box">
+                <div class="challenge-header">
+                    <span>ТВОЁ ИСПЫТАНИЕ</span>
+                    <span id="rarity" class="rarity">ОЖИДАНИЕ</span>
+                </div>
+                <div id="result" class="result">Нажми кнопку, чтобы получить задание</div>
+                <div id="challenge-category" class="challenge-category">RANDOM CHALLENGE</div>
+            </div>
+
+            <button id="generate" type="button">
+                <span>СГЕНЕРИРОВАТЬ ИСПЫТАНИЕ</span><span class="arrow">→</span>
+            </button>
+            <button id="copy" class="copy-button" type="button">КОПИРОВАТЬ ИСПЫТАНИЕ</button>
+        </section>
+
+        <footer>
+            <span>RANDOM CHALLENGE © 2027</span>
+            <span>CREATE YOUR OWN ADVENTURE</span>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
